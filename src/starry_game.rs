@@ -350,7 +350,7 @@ impl Game for StarryGame {
         // 0002's open question is whether this wants an orthographic projection
         // instead, and this is the arrangement that answers it.
         camera.position = vec3(0.0, BOARD * 2.05, BOARD * 1.15);
-        camera.target = Vec3::ZERO;
+        camera.look_at(Vec3::ZERO);
         camera.fov_y = 26f32.to_radians();
 
         // across the board rather than straight down, so a tile's own shadow
