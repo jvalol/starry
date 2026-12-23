@@ -484,7 +484,7 @@ mod tests {
             let mut game = StarryGame::new(true);
             let mut geometry = Geometry::new();
             let mut text = TextRenderer::new();
-            let sound = SoundSystem::new();
+            let sound = SoundSystem::silent();
             let mut scene = Scene::new();
             let mut camera = Camera::new();
 
@@ -584,7 +584,7 @@ mod tests {
 
         let mut geometry = Geometry::new();
         let mut text_renderer = TextRenderer::new();
-        let sounds = SoundSystem::new();
+        let sounds = SoundSystem::silent();
         for _ in 0..400 {
             game.update(0.05, &mut geometry, &mut text_renderer, &sounds);
         }
@@ -604,7 +604,7 @@ mod tests {
         let mut game = StarryGame::new(false);
         let mut geometry = Geometry::new();
         let mut text_renderer = TextRenderer::new();
-        let sounds = SoundSystem::new();
+        let sounds = SoundSystem::silent();
 
         game.update(0.016, &mut geometry, &mut text_renderer, &sounds);
         let after_one = text_renderer.render_texts.len();
